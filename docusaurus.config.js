@@ -153,7 +153,7 @@ module.exports = {
           {
             tagName: 'meta',
             name: 'algolia-site-verification',
-            content: '659B9D1395B163D5',
+            content: '3512914B875F6000',
           },
           {
             tagName: 'link',
