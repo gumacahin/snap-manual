@@ -24,11 +24,6 @@ module.exports = {
   organizationName: 'gumacahin', // Usually your GitHub org/user name.
   projectName: 'snap-manual', // Usually your repo name.
   themeConfig: {
-    algolia: {
-      apiKey: '06c69c23b8f0391fe8e028e769b2f7cd',
-      indexName: 'SNAP Hydroponics Manual',
-      appId: 'DDDMWD4I5O',
-    },
     navbar: {
       hideOnScroll: true,
       title: 'SNAP Hydroponics',
@@ -111,6 +106,17 @@ module.exports = {
       },
     ],
   },
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        // There is no Filipino stemmer, so both locales use the English one.
+        language: ['en'],
+        hashed: true,
+        indexBlog: false,
+      },
+    ],
+  ],
   presets: [
     [
       '@docusaurus/preset-classic',
@@ -150,11 +156,6 @@ module.exports = {
           'queryString',
         ],
         pwaHead: [
-          {
-            tagName: 'meta',
-            name: 'algolia-site-verification',
-            content: '3512914B875F6000',
-          },
           {
             tagName: 'link',
             rel: 'icon',
